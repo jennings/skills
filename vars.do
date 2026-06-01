@@ -1,0 +1,1 @@
+echo "AGENT=claude-code"
